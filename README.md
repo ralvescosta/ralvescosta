@@ -1,4 +1,4 @@
-### Hi, I'm Rafael A.C 👋
+### Hi, I'm Rafael Costa 👋
 
 Backend engineer building APIs, cloud infrastructure, and data-heavy systems — Go, Rust, and Kubernetes day to day.
 
