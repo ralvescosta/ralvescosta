@@ -9,14 +9,20 @@ Backend engineer building APIs, cloud infrastructure, and data-heavy systems —
 ### Focus
 
 - Backend services and APIs (Go / Node.js / Rust)
-- Cloud & platform engineering (AWS, Kubernetes, Helm, Terraform, Docker)
+- Cloud & platform engineering (AWS, Kubernetes, Helm, Argo, Terraform, Docker)
 - Data stores (PostgreSQL, Redis, MongoDB, MySQL)
 
 ### Technologies I work with
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=go,rust,nodejs,docker,kubernetes,terraform,aws,postgres,redis,mongodb,mysql,git" alt="Technologies I work with" />
+    <img src="https://skillicons.dev/icons?i=go,rust,nodejs,docker,kubernetes" alt="Go Rust Node Docker Kubernetes" />
+  </a>
+  <a href="https://argo-cd.readthedocs.io/">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/argocd/argocd-original.svg" alt="Argo CD" height="48" />
+  </a>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=terraform,aws,postgres,redis,mongodb,mysql,git" alt="Terraform AWS Postgres Redis MongoDB MySQL Git" />
   </a>
 </p>
 
