@@ -23,8 +23,8 @@ Backend engineer building APIs, cloud infrastructure, and data-heavy systems —
 ### GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ralvescosta&show_icons=true&include_all_commits=true&count_private=true&theme=transparent&hide_border=true" alt="Rafael's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ralvescosta&layout=compact&theme=transparent&hide_border=true" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats.shion.dev/api?username=ralvescosta&show_icons=true&include_all_commits=true&count_private=true&theme=transparent&hide_border=true" alt="Rafael's GitHub stats" />
+  <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ralvescosta&layout=compact&theme=transparent&hide_border=true" alt="Top languages" />
 </p>
 
 ### Find me elsewhere
