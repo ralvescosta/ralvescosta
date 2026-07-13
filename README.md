@@ -8,7 +8,7 @@ Backend engineer building APIs, cloud infrastructure, and data-heavy systems —
 
 ### Focus
 
-- Backend services and APIs (Go / Node.js / Rust)
+- Backend services and APIs (Go / Rust / Node.js )
 - Cloud & platform engineering (AWS, Kubernetes, Helm, Argo, Terraform, Docker)
 - Data stores (PostgreSQL, Redis, MongoDB, MySQL)
 
